@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <titel>
+            Assignment 18
+        </titel>
+        <style>
+            h1 {
+                text-align: center;
+                background-color: blue;
+                color: white;
+                height: 60px;
+                align-items: center;
+            }
+            table{
+                border-collapse: collapse;
+                width: 80%;
+            }
+            th, td {
+                border: 1px solid #ddd;
+                padding: 8px;
+                text-align: left;
+            }
+            th {
+                background-color: #f2f2f2;
+                text-align: center;
+            }
+            thead {
+                font-weight: bold;
+                text-align: center;
+            }
+            label {
+                display: block;
+                margin-top: 10px;
+            }
+            input[type="submit"]{
+                margin-top: 10px;
+                background-color: blue;
+                color: rgb(5, 4, 4);
+            }
+            textarea {
+                width: 70%;
+                height: 50px;
+            }
+            h2 {
+                text-align: center;
+                background-color: blue;
+                color: white;
+                height: 50px;
+                align-items: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1> ABC College Admission 2026</h1>
+        <h3> Courses and Fees</h3>
+        <table>
+            <thead> Available Courses </thead>
+            <tr>
+                <th> Course</th>
+                <th> Seats </th>
+                <th> Fees </th>
+            </tr>
+            <tr>
+                <td> B.Tech CSE </td>
+                <td> 120</td>
+                <td> ₹90,000 </td>
+            </tr>
+            <tr>
+                <td> BCA </td>
+                <td> 60</td>
+                <td> ₹45,000 </td>
+            </tr>
+        </table>
+        <form>
+            <legend> Application Form </legend>
+            <fieldset>
+                <legend> Personal Details </legend>
+                <label for="name" placeholder="Enter your name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email" placeholder="Enter your email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="phone" placeholder="Enter your phone number">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <label for="course"> Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Select a course</option>
+                    <option value="btech">B.Tech CSE</option>
+                    <option value="bca">BCA</option>
+                </select>
+                <label for="Statement" placeholder="Enter your statement">Statement:</label>
+                <textarea id="Statement" name="Statement" required></textarea><br>
+                <input type="submit" value="Submit">
+                
+            </fieldset>
+        </form>
+        <h2> &copy; 2026 ABC College</h2>
+    </body>
+</html>
